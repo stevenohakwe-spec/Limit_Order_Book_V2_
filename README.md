@@ -1,4 +1,3 @@
-# Limit_Order_Book_V2_
 # Limit Order Book (LOB)
 
 ## Project Overview
